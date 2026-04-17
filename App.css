@@ -1,0 +1,22 @@
+.card {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn-show {
+    border: 2px solid black;
+}
+
+.btn-hide {
+    border: 2px solid black;
+
+}
+.p-text{
+    text-align: center;
+}
+.inpt{
+    text-align: center;
+    border: 2px solid black;
+}
